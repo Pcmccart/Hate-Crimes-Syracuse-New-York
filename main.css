@@ -1,0 +1,94 @@
+body {
+  background-color: WhiteSmoke;
+}
+
+
+.banner {
+  color: #ffffff;
+  font-size: 15px;
+  background-color: #00344c;
+  padding: 10px;
+  font-weight: normal;
+}
+
+.top {
+  text-align: center;
+  max-width: 1300px;
+  margin-left: auto;
+    margin-right: auto;
+}
+
+.firstdata {
+  background-color: Gainsboro;
+  padding: 24px;             
+  border-radius: 8px;        
+  margin: 20px 0;
+  max-width: 900px;
+  margin: 0 auto;
+
+}
+
+.seconddata {
+  background-color: Gainsboro;
+  padding: 24px;             
+  border-radius: 8px;        
+  margin: 20px 0;
+  max-width: 900px;
+  margin: 0 auto;
+}
+  
+.deck {
+  font-weight: normal;
+  font-size: 17px;
+  color: dimgray;
+  font-style: italic;
+  font-family: arial, sans-serif;
+}
+
+.partone {
+  max-width: 1300px;
+  margin-left: auto;
+    margin-right: auto;
+
+}
+
+.parttwo {
+  max-width: 1300px;
+  margin-left: auto;
+    margin-right: auto;
+}
+
+
+.partthree {
+  max-width: 1300px;
+  margin-left: auto;
+    margin-right: auto;
+}
+
+
+.articleaudio {
+  ax-width: 1300px;
+  margin-left: auto;
+    margin-right: auto;
+}
+
+.image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 32px auto;
+  padding: 40px;
+  max-width: 520px;
+  border-radius: 20px;
+  background-color: Gainsboro;
+  text-align: center;
+  font-family: arial, sans-serif;
+  font-size: 15px;
+  color: dimgray;
+ 
+}
+
+/*Your CSS goes here.*/
+
+
+
